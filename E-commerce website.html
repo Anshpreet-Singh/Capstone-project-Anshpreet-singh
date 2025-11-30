@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Fashion Store</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        /* Sticky Navigation Bar */
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 10px 20px;
+            border-bottom: 1px solid #ccc;
+        }
+        nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: black;
+        }
+
+        /* Hero Banner */
+        .hero {
+            height: 300px;
+            background: url("https://via.placeholder.com/1200x400") center/cover;
+            color: rgb(145, 60, 202);
+            padding: 40px;
+        }
+
+        .hero h1 {
+            margin-top: 60px;
+        }
+
+        /* Flash Sale */
+        .flash {
+            background: red;
+            color: rgba(2, 1, 10, 0.651);
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        /* Categories */
+        .categories {
+            padding: 20px;
+            text-align: center;
+        }
+        .cat-box {
+            display: inline-block;
+            width: 300px;
+            background: white;
+            margin: 10px;
+            padding: 20px;
+        }
+
+        /* Layout: Filters + Products */
+        .layout {
+            padding: 40px;
+        }
+        .sidebar {
+            width: 300px;
+            background: white;
+            padding: 20px;
+            float: left;
+        }
+        .products {
+            margin-left: 220px;
+        }
+        .product-box {
+            width: 200px;
+            background: white;
+            padding: 20px;
+            display: inline-block;
+            margin: 20px;
+            text-align: center;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 20px;
+        }
+        .review {
+            background: white;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: black;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: rgb(20, 97, 79);
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Fashion Store</a>
+        <a href="#">Search</a>
+        <a href="#">Cart</a>
+        <a href="#">Login</a>
+    </nav>
+
+    <!-- Hero Banner -->
+    <div class="hero">
+        <h1>Winter Collection Sale</h1>
+        <p>Get up to 50% OFF on Jackets!</p>
+    </div>
+
+    <!-- Flash Sale -->
+    <div class="flash">FLASH SALE: Hurry! Ends Soon!</div>
+
+    <!-- Categories -->
+    <div class="categories">
+        <h2>Categories</h2>
+
+        <div class="cat-box">
+            <img src="Men-Featured.jpg" width="300px" height="300px"><br>Men
+        </div>
+        <div class="cat-box">
+            <img src="Women-Featured.jpg" width="300px" height="300px"><br>Women
+        </div>
+        <div class="cat-box">
+            <img src="Fashion-accessories.webp" width="300px" height="300px"><br>Accessories
+        </div>
+    </div>
+
+    <!-- Layout -->
+    <div class="layout">
+
+        <!-- Filters -->
+        <div class="sidebar">
+            <h3>Filters</h3>
+            <label><input type="checkbox"> Men</label><br>
+            <label><input type="checkbox"> Women</label><br>
+            <label><input type="checkbox"> Accessories</label><br><br>
+
+            <label>Price:</label><br>
+            <input type="range">
+        </div>
+
+        <!-- Products -->
+        <div class="products">
+            <h2>Products</h2>
+
+            <div class="product-box">
+                <img src="Jacket.jpg" width="150px" height="150px"><br>
+                Jacket<br>
+                ₹1999<br>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-box">
+                <img src="shoes.webp" width="150px" height="150px"><br>
+                Shoes<br>
+                ₹1299<br>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-box">
+                <img src="Watche.webp" width="150px" height="150px"><br>
+                Watch<br>
+                ₹2499<br>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+
+        <div style="clear:both;"></div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="testimonials">
+        <h2>Customer Reviews</h2>
+
+        <div class="review">“Great quality products!”</div>
+        <div class="review">“Fast delivery and good service.”</div>
+        <div class="review">“Loved the jackets!”</div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+        <h2>Join Our Newsletter</h2>
+        <input placeholder="Enter your email">
+        <button>Subscribe</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Fashion Store • All Rights Reserved
+    </footer>
+
+</body>
+</html>
